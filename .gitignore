@@ -1,0 +1,16 @@
+# Local configuration and environment files
+.env
+.env.*
+!.env.example
+
+# Editor and operating-system files
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+
+# Logs, temporary files, and local exports
+*.log
+tmp/
+uploads/
+*.sql.gz
